@@ -1,0 +1,33 @@
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter notebooks (if any)
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# Data files (optional – keep if you don't want to commit datasets)
+data/*.csv
+data/*.db
+!data/README.md
+
+# Trained ML models
+data/models/*.pkl
+!data/models/README.md
+
+# Logs
+logs/
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
